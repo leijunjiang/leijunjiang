@@ -4,5 +4,5 @@
   - Ruby on Rails
   - Node.js React
 - current learning
-  - Goland
+  - Golang
   - Rust
